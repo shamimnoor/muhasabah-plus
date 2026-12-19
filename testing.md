@@ -2,7 +2,9 @@
 
 Use Node.js 22 or newer and install the locked dependencies with `npm ci`.
 
-Run the offline unit tests and server-side type checks:
+Run the offline unit tests and server-side type checks. The unit tests also confirm that
+every file the app refers to exists with exactly the same letter case, because Netlify
+serves paths case-insensitively but local development and other hosts do not:
 
 ```sh
 npm test

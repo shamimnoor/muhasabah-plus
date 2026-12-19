@@ -3,10 +3,16 @@
  * ('unsafe-inline') the policy lists the SHA-256 hash of each one found in the HTML pages.
  * Editing an inline script is safe: the hashes are recomputed on every deploy.
  * Output: a `_headers` file in the publish directory (generated, not committed). */
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, readdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 
-const PAGES = ["index.html", "offline.html"];
+/* Every published page is scanned, so an inline script added to any of them keeps working. */
+const PAGES = [];
+for (const dir of [".", "legal", "widgets"]) {
+  let names = [];
+  try { names = await readdir(dir); } catch { continue; }
+  for (const name of names.sort()) if (name.endsWith(".html")) PAGES.push(dir === "." ? name : dir + "/" + name);
+}
 const hash = (s) => `'sha256-${createHash("sha256").update(s, "utf8").digest("base64")}'`;
 
 const scripts = new Set();
