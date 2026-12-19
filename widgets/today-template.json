@@ -1,0 +1,28 @@
+{
+  "type": "AdaptiveCard",
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.6",
+  "body": [
+    {
+      "type": "ColumnSet",
+      "columns": [
+        { "type": "Column", "width": "auto", "items": [{ "type": "Image", "url": "${icon}", "size": "Small", "altText": "Muhasabah: Islamic Lifestyle" }] },
+        { "type": "Column", "width": "stretch", "verticalContentAlignment": "Center", "items": [{ "type": "TextBlock", "text": "${title}", "weight": "Bolder", "size": "Medium", "wrap": true }] }
+      ]
+    },
+    {
+      "type": "FactSet",
+      "spacing": "Medium",
+      "facts": [
+        { "title": "${progressLabel}", "value": "${progress}" },
+        { "title": "${balanceLabel}", "value": "${balance}" }
+      ]
+    },
+    { "type": "TextBlock", "text": "${nextLabel}", "isSubtle": true, "spacing": "Medium", "size": "Small" },
+    { "type": "TextBlock", "text": "${next}", "wrap": true, "maxLines": 2 }
+  ],
+  "actions": [
+    { "type": "Action.Execute", "title": "✅ ${openLabel}", "verb": "today" },
+    { "type": "Action.Execute", "title": "📝 ${journalLabel}", "verb": "journal" }
+  ]
+}

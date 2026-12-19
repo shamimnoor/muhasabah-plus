@@ -1,0 +1,19 @@
+# Muhasabah: Islamic Lifestyle
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /.netlify/
+Disallow: /offline.html
+Disallow: /share-target
+Disallow: /widgets/
+Disallow: /tests/
+Disallow: /tools/
+Disallow: /db/
+Disallow: /lib/
+Disallow: /scripts/
+Disallow: /src/
+Disallow: /netlify/
+Disallow: /node_modules/
+Disallow: /android/
+
+Sitemap: https://muhasabah-plus.app/sitemap.xml

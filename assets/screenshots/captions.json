@@ -1,0 +1,288 @@
+[
+  {
+    "file": "01-home",
+    "en": {
+      "headline": "Your Islamic life, in one app",
+      "sub": "Prayer times, your day at a glance and every mini-app on one home screen"
+    },
+    "bn": {
+      "headline": "আপনার ইসলামি জীবন, এক অ্যাপে",
+      "sub": "নামাজের সময়, দিনের সারাংশ ও সব মিনি-অ্যাপ — এক হোম স্ক্রিনে"
+    }
+  },
+  {
+    "file": "02-feed",
+    "en": {
+      "headline": "One post. A moment to reflect.",
+      "sub": "Quran, Hadith, Hikmah, Duas & Seerah in your personal swipe feed"
+    },
+    "bn": {
+      "headline": "একটি পোস্ট, একটু আত্মচিন্তা",
+      "sub": "কুরআন, হাদিস, হিকমাহ, দোয়া ও সীরাত — আপনার ব্যক্তিগত ফিডে"
+    }
+  },
+  {
+    "file": "03-feed-sources",
+    "en": {
+      "headline": "Your feed, your mix",
+      "sub": "Pick the apps your feed draws from — random mix or more / less per app"
+    },
+    "bn": {
+      "headline": "আপনার ফিড, আপনার পছন্দে",
+      "sub": "কোন অ্যাপ থেকে কত পোস্ট আসবে — র‍্যান্ডম বা নিজের মতো কম / বেশি"
+    }
+  },
+  {
+    "file": "04-prayer-times",
+    "en": {
+      "headline": "Never miss a prayer",
+      "sub": "Start, end and live countdown for all five prayers"
+    },
+    "bn": {
+      "headline": "আর কোনো নামাজ মিস নয়",
+      "sub": "পাঁচ ওয়াক্তের শুরু, শেষ ও লাইভ কাউন্টডাউন"
+    }
+  },
+  {
+    "file": "05-special-times",
+    "en": {
+      "headline": "Sehri, Iftar, Tahajjud & more",
+      "sub": "Ishraq, Chasht, Awwabin and forbidden times — all with countdowns"
+    },
+    "bn": {
+      "headline": "সেহরি, ইফতার, তাহাজ্জুদ ও আরও",
+      "sub": "ইশরাক, চাশত, আউয়াবিন ও নিষিদ্ধ সময় — কাউন্টডাউনসহ"
+    }
+  },
+  {
+    "file": "06-qibla",
+    "en": {
+      "headline": "Find the Qibla anywhere",
+      "sub": "Sensor-based compass with calibration and distance to Makkah"
+    },
+    "bn": {
+      "headline": "যেকোনো জায়গায় কিবলা খুঁজুন",
+      "sub": "সেন্সরভিত্তিক কম্পাস, ক্যালিব্রেশন ও মক্কার দূরত্ব"
+    }
+  },
+  {
+    "file": "07-mosques",
+    "en": {
+      "headline": "Mosques near you",
+      "sub": "Google Maps integration — directions in one tap"
+    },
+    "bn": {
+      "headline": "আপনার কাছের মসজিদ",
+      "sub": "Google Maps সংযুক্ত — এক ট্যাপে দিকনির্দেশ"
+    }
+  },
+  {
+    "file": "08-widget",
+    "en": {
+      "headline": "Your deen on the home screen",
+      "sub": "Widget: pick prayers, amol, checklists — add in one tap"
+    },
+    "bn": {
+      "headline": "হোম স্ক্রিনেই আপনার দ্বীন",
+      "sub": "উইজেট উইজার্ড: নামাজ, আমল, ধারা — এক ট্যাপে যোগ"
+    }
+  },
+  {
+    "file": "09-essential-amol",
+    "en": {
+      "headline": "The amol that matter most",
+      "sub": "One-tap check-ins with virtue and source, synced to analytics"
+    },
+    "bn": {
+      "headline": "সবচেয়ে প্রয়োজনীয় আমল",
+      "sub": "ফজিলত ও সূত্রসহ এক-ট্যাপ চেক-ইন, অ্যানালিটিক্সে সিঙ্ক"
+    }
+  },
+  {
+    "file": "10-quran",
+    "en": {
+      "headline": "The Holy Quran, beautifully offline",
+      "sub": "Uthmani or Indo-Pak mushaf, 114 surahs, one tidy navigation bar"
+    },
+    "bn": {
+      "headline": "পবিত্র কুরআন, অফলাইনে সুন্দরভাবে",
+      "sub": "উসমানি বা ইন্দো-পাক মুসহাফ, ১১৪ সূরা, গোছানো নেভিগেশন বার"
+    }
+  },
+  {
+    "file": "11-quran-search",
+    "en": {
+      "headline": "Search every ayah instantly",
+      "sub": "Full-text search in Arabic, English and Bengali — even without harakat"
+    },
+    "bn": {
+      "headline": "যেকোনো আয়াত মুহূর্তেই খুঁজুন",
+      "sub": "আরবি, বাংলা ও ইংরেজিতে পূর্ণ খোঁজ — হরকত ছাড়াও"
+    }
+  },
+  {
+    "file": "12-hadith",
+    "en": {
+      "headline": "Authentic hadith at your fingertips",
+      "sub": "Bukhari, Muslim and more — with search, bookmarks and share"
+    },
+    "bn": {
+      "headline": "হাতের মুঠোয় সহিহ হাদিস",
+      "sub": "বুখারী, মুসলিম ও আরও — খোঁজ, বুকমার্ক ও শেয়ারসহ"
+    }
+  },
+  {
+    "file": "13-duas-ilm",
+    "en": {
+      "headline": "Duas & Ilm, neatly organised",
+      "sub": "Every dua category, daily amol and the 99 Names in one contents page"
+    },
+    "bn": {
+      "headline": "দোয়া ও ইলম, সুন্দরভাবে সাজানো",
+      "sub": "সব দোয়ার বিভাগ, দৈনিক আমল ও ৯৯ নাম — এক সূচিপত্রে"
+    }
+  },
+  {
+    "file": "14-names",
+    "en": {
+      "headline": "The 99 Names of Allah",
+      "sub": "Arabic, meaning and benefit — with masnun duas, source and bookmarks"
+    },
+    "bn": {
+      "headline": "আল্লাহর ৯৯টি নাম",
+      "sub": "আরবি, অর্থ ও ফজিলত — মাসনুন দোয়া, সূত্র ও বুকমার্কসহ"
+    }
+  },
+  {
+    "file": "15-seerah",
+    "en": {
+      "headline": "Read the Seerah. Keep it with you.",
+      "sub": "Attributed source, reading languages and offline chapters"
+    },
+    "bn": {
+      "headline": "নবীজির জীবনচরিত, আপনার সঙ্গে",
+      "sub": "মূল উৎস, পড়ার ভাষা ও অফলাইন অধ্যায়"
+    }
+  },
+  {
+    "file": "16-hikmah",
+    "en": {
+      "headline": "Wisdom of the Prophet ﷺ & scholars",
+      "sub": "Topics, authors, search, bookmarks and your own entries"
+    },
+    "bn": {
+      "headline": "নবী ﷺ ও আলেমদের হিকমাহ",
+      "sub": "বিষয়, বক্তা, খোঁজ, বুকমার্ক ও নিজের লেখা"
+    }
+  },
+  {
+    "file": "17-zikr",
+    "en": {
+      "headline": "A tasbih that feels real",
+      "sub": "Vibration, targets, rounds and history"
+    },
+    "bn": {
+      "headline": "সত্যিকারের অনুভূতির তাসবিহ",
+      "sub": "কম্পন, লক্ষ্য, রাউন্ড ও ইতিহাস"
+    }
+  },
+  {
+    "file": "18-todo",
+    "en": {
+      "headline": "A To-Do list that respects your time",
+      "sub": "Deadlines, points and quick add"
+    },
+    "bn": {
+      "headline": "সময়কে সম্মান করে এমন করণীয় তালিকা",
+      "sub": "সময়সীমা, পয়েন্ট ও দ্রুত যোগ"
+    }
+  },
+  {
+    "file": "19-habits",
+    "en": {
+      "headline": "Build Islamic habits that last",
+      "sub": "Fard, Sunnah, Nafl & personal goals with streaks"
+    },
+    "bn": {
+      "headline": "টিকে থাকার মতো ইসলামি অভ্যাস",
+      "sub": "ফরজ, সুন্নত, নফল ও ব্যক্তিগত লক্ষ্য, ধারাসহ"
+    }
+  },
+  {
+    "file": "20-analytics",
+    "en": {
+      "headline": "See your whole life at a glance",
+      "sub": "Rings, trends and scorecards across every module"
+    },
+    "bn": {
+      "headline": "পুরো জীবন এক নজরে",
+      "sub": "প্রতিটি মডিউলের রিং, ট্রেন্ড ও স্কোরকার্ড"
+    }
+  },
+  {
+    "file": "21-muhasabah",
+    "en": {
+      "headline": "Nafs · Qalb · Ruh",
+      "sub": "An honest spiritual audit — self, heart and soul scores"
+    },
+    "bn": {
+      "headline": "নফস · কলব · রূহ",
+      "sub": "সততার আত্মহিসাব — নিজ, হৃদয় ও আত্মার স্কোর"
+    }
+  },
+  {
+    "file": "22-diary",
+    "en": {
+      "headline": "A private diary for every day",
+      "sub": "Autosave with clear “Saved ✓” confirmation and streaks"
+    },
+    "bn": {
+      "headline": "প্রতিদিনের ব্যক্তিগত ডায়েরি",
+      "sub": "অটোসেভ, স্পষ্ট “সংরক্ষিত ✓” নিশ্চয়তা ও ধারা"
+    }
+  },
+  {
+    "file": "23-notes",
+    "en": {
+      "headline": "Notes like Keep, made for you",
+      "sub": "Text, checklists, photos, audio, video — and a calculator"
+    },
+    "bn": {
+      "headline": "Keep-এর মতো নোট, আপনার জন্য",
+      "sub": "লেখা, চেকলিস্ট, ছবি, অডিও, ভিডিও — এবং ক্যালকুলেটর"
+    }
+  },
+  {
+    "file": "24-ledger",
+    "en": {
+      "headline": "Account Book — your pocket ledger",
+      "sub": "Customer dues, daily cash & payroll with running balances"
+    },
+    "bn": {
+      "headline": "হিসাব খাতা — পকেটের লেজার",
+      "sub": "বাকির খাতা, দৈনিক ক্যাশ ও বেতন — চলতি ব্যালেন্সসহ"
+    }
+  },
+  {
+    "file": "25-bookmarks",
+    "en": {
+      "headline": "Everything you saved, in one place",
+      "sub": "Ayahs, hadith, duas, names and wisdom — gathered across every app"
+    },
+    "bn": {
+      "headline": "সব সংরক্ষিত, এক জায়গায়",
+      "sub": "আয়াত, হাদিস, দোয়া, নাম ও হিকমাহ — সব অ্যাপ থেকে একসাথে"
+    }
+  },
+  {
+    "file": "26-your-data",
+    "en": {
+      "headline": "Your data. Free to take anywhere.",
+      "sub": "Free export, import and permission-based backups"
+    },
+    "bn": {
+      "headline": "আপনার ডেটা, আপনার নিয়ন্ত্রণে",
+      "sub": "বিনামূল্যে এক্সপোর্ট, ইমপোর্ট ও অনুমতিভিত্তিক ব্যাকআপ"
+    }
+  }
+]

@@ -1,0 +1,602 @@
+{
+  "id": "/",
+  "name": "Muhasabah: Islamic Lifestyle",
+  "short_name": "Muhasabah",
+  "description": "Muhasabah: Islamic Lifestyle. Your whole Muslim day in one app: a personal Reminder feed (Quran, Hadith, Hikmah, Duas and Seerah — you choose the mix), prayer times with live countdowns (Sehri, Iftar, Tahajjud, Ishraq, forbidden times), Qibla compass, nearby mosques, essential daily amol, the Quran with full-text search, Hadith, the Seerah, Masnun duas and the 99 Names of Allah, habits, to-dos, Keep-style notes, a ledger (hisab khata), zikr counter, a private diary, bookmarks across every app and home-screen widgets — with a 360° Nafs · Qalb · Ruh analytics dashboard. Free, works offline, data stays on your device. No ads.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "tabbed",
+    "standalone",
+    "minimal-ui"
+  ],
+  "tab_strip": {
+    "home_tab": {
+      "scope_patterns": [
+        {
+          "pathname": "/"
+        }
+      ],
+      "icons": [
+        {
+          "src": "/icons/icon-96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        },
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    "new_tab_button": {
+      "url": "/?source=tabbed-new-tab"
+    }
+  },
+  "orientation": "portrait",
+  "background_color": "#0a0d14",
+  "theme_color": "#0a0d14",
+  "categories": [
+    "lifestyle",
+    "productivity",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-48.png",
+      "sizes": "48x48",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/assets/screenshots/01-home.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Your Islamic life, in one app — Prayer times, your day at a glance and every mini-app on one home screen"
+    },
+    {
+      "src": "/assets/screenshots/02-feed.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "One post. A moment to reflect. — Quran, Hadith, Hikmah, Duas & Seerah in your personal swipe feed"
+    },
+    {
+      "src": "/assets/screenshots/03-feed-sources.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Your feed, your mix — Pick the apps your feed draws from — random mix or more / less per app"
+    },
+    {
+      "src": "/assets/screenshots/04-prayer-times.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Never miss a prayer — Start, end and live countdown for all five prayers"
+    },
+    {
+      "src": "/assets/screenshots/05-special-times.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Sehri, Iftar, Tahajjud & more — Ishraq, Chasht, Awwabin and forbidden times — all with countdowns"
+    },
+    {
+      "src": "/assets/screenshots/06-qibla.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Find the Qibla anywhere — Sensor-based compass with calibration and distance to Makkah"
+    },
+    {
+      "src": "/assets/screenshots/07-mosques.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Mosques near you — Google Maps integration — directions in one tap"
+    },
+    {
+      "src": "/assets/screenshots/08-widget.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Your deen on the home screen — Widget: pick prayers, amol, checklists — add in one tap"
+    },
+    {
+      "src": "/assets/screenshots/09-essential-amol.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "The amol that matter most — One-tap check-ins with virtue and source, synced to analytics"
+    },
+    {
+      "src": "/assets/screenshots/10-quran.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "The Holy Quran, beautifully offline — Uthmani or Indo-Pak mushaf, 114 surahs, one tidy navigation bar"
+    },
+    {
+      "src": "/assets/screenshots/11-quran-search.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Search every ayah instantly — Full-text search in Arabic, English and Bengali — even without harakat"
+    },
+    {
+      "src": "/assets/screenshots/12-hadith.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Authentic hadith at your fingertips — Bukhari, Muslim and more — with search, bookmarks and share"
+    },
+    {
+      "src": "/assets/screenshots/13-duas-ilm.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Duas & Ilm, neatly organised — Every dua category, daily amol and the 99 Names in one contents page"
+    },
+    {
+      "src": "/assets/screenshots/14-names.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "The 99 Names of Allah — Arabic, meaning and benefit — with masnun duas, source and bookmarks"
+    },
+    {
+      "src": "/assets/screenshots/15-seerah.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Read the Seerah. Keep it with you. — Attributed source, reading languages and offline chapters"
+    },
+    {
+      "src": "/assets/screenshots/16-hikmah.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Wisdom of the Prophet ﷺ & scholars — Topics, authors, search, bookmarks and your own entries"
+    },
+    {
+      "src": "/assets/screenshots/17-zikr.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "A tasbih that feels real — Vibration, targets, rounds and history"
+    },
+    {
+      "src": "/assets/screenshots/18-todo.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "A To-Do list that respects your time — Deadlines, points and quick add"
+    },
+    {
+      "src": "/assets/screenshots/19-habits.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Build Islamic habits that last — Fard, Sunnah, Nafl & personal goals with streaks"
+    },
+    {
+      "src": "/assets/screenshots/20-analytics.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "See your whole life at a glance — Rings, trends and scorecards across every module"
+    },
+    {
+      "src": "/assets/screenshots/21-muhasabah.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Nafs · Qalb · Ruh — An honest spiritual audit — self, heart and soul scores"
+    },
+    {
+      "src": "/assets/screenshots/22-diary.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "A private diary for every day — Autosave with clear “Saved ✓” confirmation and streaks"
+    },
+    {
+      "src": "/assets/screenshots/23-notes.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Notes like Keep, made for you — Text, checklists, photos, audio, video — and a calculator"
+    },
+    {
+      "src": "/assets/screenshots/24-ledger.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Account Book — your pocket ledger — Customer dues, daily cash & payroll with running balances"
+    },
+    {
+      "src": "/assets/screenshots/25-bookmarks.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Everything you saved, in one place — Ayahs, hadith, duas, names and wisdom — gathered across every app"
+    },
+    {
+      "src": "/assets/screenshots/26-your-data.webp",
+      "sizes": "1080x1920",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Your data. Free to take anywhere. — Free export, import and permission-based backups"
+    },
+    {
+      "src": "/assets/screenshots/w-01-home.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Your Islamic life, in one app — Prayer times, your day at a glance and every mini-app on one home screen"
+    },
+    {
+      "src": "/assets/screenshots/w-04-prayer-times.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Never miss a prayer — Start, end and live countdown for all five prayers"
+    },
+    {
+      "src": "/assets/screenshots/w-09-essential-amol.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "The amol that matter most — One-tap check-ins with virtue and source, synced to analytics"
+    },
+    {
+      "src": "/assets/screenshots/w-10-quran.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "The Holy Quran, beautifully offline — Uthmani or Indo-Pak mushaf, 114 surahs, one tidy navigation bar"
+    },
+    {
+      "src": "/assets/screenshots/w-13-duas-ilm.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Duas & Ilm, neatly organised — Every dua category, daily amol and the 99 Names in one contents page"
+    },
+    {
+      "src": "/assets/screenshots/w-15-seerah.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Read the Seerah. Keep it with you. — Attributed source, reading languages and offline chapters"
+    },
+    {
+      "src": "/assets/screenshots/w-20-analytics.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "See your whole life at a glance — Rings, trends and scorecards across every module"
+    },
+    {
+      "src": "/assets/screenshots/w-23-notes.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Notes like Keep, made for you — Text, checklists, photos, audio, video — and a calculator"
+    },
+    {
+      "src": "/assets/screenshots/w-24-ledger.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Account Book — your pocket ledger — Customer dues, daily cash & payroll with running balances"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Prayer hub",
+      "short_name": "Prayer",
+      "description": "Prayer times with countdown, Qibla, mosques and essential amol",
+      "url": "/?open=prayer&source=shortcut",
+      "icons": [
+        {
+          "src": "/icons/shortcut.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Quran",
+      "short_name": "Quran",
+      "description": "Read the Holy Quran — Uthmani or Indo-Pak mushaf, offline",
+      "url": "/?open=quran&source=shortcut",
+      "icons": [
+        {
+          "src": "/icons/shortcut.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Reminder feed",
+      "short_name": "Reminder",
+      "description": "A verse, hadith, dua or wisdom to reflect on",
+      "url": "/?open=reminder&source=shortcut",
+      "icons": [
+        {
+          "src": "/icons/shortcut.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Zikr counter",
+      "short_name": "Zikr",
+      "description": "Open the digital tasbih",
+      "url": "/?open=zikr&source=shortcut",
+      "icons": [
+        {
+          "src": "/icons/shortcut.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Quick check-in",
+      "short_name": "Check-in",
+      "description": "Tick today’s habits from a one-tap widget",
+      "url": "/widgets/?view=habits&source=shortcut",
+      "icons": [
+        {
+          "src": "/icons/shortcut.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Quick to-do",
+      "short_name": "To-Do",
+      "description": "Add or complete a to-do instantly",
+      "url": "/widgets/?view=todo&add=1&source=shortcut",
+      "icons": [
+        {
+          "src": "/icons/shortcut.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "New note",
+      "short_name": "Note",
+      "description": "Write a note, checklist or voice memo",
+      "url": "/?open=notes&source=shortcut",
+      "icons": [
+        {
+          "src": "/icons/shortcut.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Write in diary",
+      "short_name": "Diary",
+      "description": "Open today’s private diary entry",
+      "url": "/?source=note",
+      "icons": [
+        {
+          "src": "/icons/shortcut.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Account Book",
+      "short_name": "Ledger",
+      "description": "Record dues, income and expenses",
+      "url": "/?open=hisab&source=shortcut",
+      "icons": [
+        {
+          "src": "/icons/shortcut.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Duas & 99 Names",
+      "short_name": "Duas",
+      "description": "Masnun duas, daily amol and Asmaul Husna",
+      "url": "/?open=duas&source=shortcut",
+      "icons": [
+        {
+          "src": "/icons/shortcut.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.shamimnoor.muhasabahplus",
+      "id": "com.shamimnoor.muhasabahplus"
+    },
+    {
+      "platform": "webapp",
+      "url": "https://muhasabah-plus.app/manifest.webmanifest"
+    }
+  ],
+  "prefer_related_applications": false,
+  "share_target": {
+    "action": "/share-target",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [
+        {
+          "name": "backup",
+          "accept": [
+            "application/json",
+            ".json",
+            "text/plain",
+            ".txt"
+          ]
+        }
+      ]
+    }
+  },
+  "file_handlers": [
+    {
+      "action": "/?source=file",
+      "accept": {
+        "application/json": [
+          ".json"
+        ],
+        "text/plain": [
+          ".txt"
+        ]
+      },
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ],
+      "launch_type": "single-client"
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+muhasabah",
+      "url": "/?protocol=%s"
+    }
+  ],
+  "edge_side_panel": {
+    "preferred_width": 420
+  },
+  "launch_handler": {
+    "client_mode": [
+      "navigate-existing",
+      "auto"
+    ]
+  },
+  "handle_links": "preferred",
+  "note_taking": {
+    "new_note_url": "/?source=note"
+  },
+  "scope_extensions": [
+    {
+      "type": "origin",
+      "origin": "https://muhasabah-plus.app"
+    }
+  ],
+  "widgets": [
+    {
+      "name": "Muhasabah — Today",
+      "short_name": "Today",
+      "description": "Today's habit progress, point balance and the next habit due.",
+      "tag": "mhs-today",
+      "template": "mhs-today",
+      "ms_ac_template": "/widgets/today-template.json",
+      "data": "/widgets/today-data.json",
+      "type": "application/json",
+      "screenshots": [
+        {
+          "src": "/assets/screenshots/08-widget.webp",
+          "sizes": "1080x1920",
+          "label": "Configurable home-screen widget with prayer countdowns and amol check-ins"
+        }
+      ],
+      "icons": [
+        {
+          "src": "/icons/icon-96.png",
+          "sizes": "96x96"
+        }
+      ],
+      "auth": false,
+      "update": 3600
+    }
+  ]
+}

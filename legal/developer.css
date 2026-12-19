@@ -1,0 +1,29 @@
+/* Developer profile page (/developer). Builds on about.css (same brand palette). */
+.dev-hero{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:40px;align-items:center;padding-top:64px}
+.dev-photo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:28px;box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 1px var(--line),0 0 60px rgba(0,230,118,.15)}
+.dev-intro{display:grid;gap:18px}
+.dev-intro .lead b{color:var(--fg)}
+.cta.left,.dev-intro .cta{justify-content:flex-start}
+.num{margin:0 0 8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+h2 em{font-style:italic;color:var(--muted)}
+.body{max-width:720px;color:#c9d6cf;font-size:17px;margin:0 0 20px}
+.body p{margin:0 0 14px}
+blockquote{margin:24px 0 0;padding:18px 22px;border-left:3px solid var(--green);background:var(--card);border-radius:0 14px 14px 0;font-size:19px;font-weight:600}
+.grid small,.steps small{display:block;color:var(--green);font-size:12px;letter-spacing:.1em;margin-bottom:6px}
+.work-card{display:flex;gap:20px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.work-card>img{flex:none;border-radius:14px}
+.work-card h3{font-size:22px}
+.work-card p{margin:0 0 12px;color:var(--muted)}
+.tag{font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.live{display:inline-block;margin-right:8px;padding:2px 8px;border-radius:99px;background:rgba(0,230,118,.15);color:var(--green);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:4px 10px;border:1px solid var(--line);border-radius:99px;font-size:13px;color:var(--fg)}
+.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.steps b{display:block;font-size:16px}
+.steps span{color:var(--muted);font-size:15px}
+.contact{border-bottom:0}
+.mail{margin:16px 0 8px;font-size:18px}
+.social{display:flex;flex-wrap:wrap;gap:16px}
+.social a{color:var(--muted)}
+@media (max-width:720px){.dev-hero{grid-template-columns:1fr;text-align:center;justify-items:center}.dev-photo{width:min(240px,70vw)}.dev-intro .cta{justify-content:center}.work-card{flex-direction:column}}

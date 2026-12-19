@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://muhasabah-plus.app/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://muhasabah-plus.app/icons/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://muhasabah-plus.app/about</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://muhasabah-plus.app/assets/screenshots/01-home.webp</image:loc></image:image>
+    <image:image><image:loc>https://muhasabah-plus.app/assets/screenshots/04-prayer-times.webp</image:loc></image:image>
+    <image:image><image:loc>https://muhasabah-plus.app/assets/screenshots/10-quran.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://muhasabah-plus.app/developer</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://muhasabah-plus.app/assets/developer/shamim-noor.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://muhasabah-plus.app/legal/privacy</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://muhasabah-plus.app/legal/terms</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://muhasabah-plus.app/legal/refund</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://muhasabah-plus.app/legal/content-rating</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>
