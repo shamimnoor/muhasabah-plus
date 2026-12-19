@@ -1,6 +1,6 @@
 {
   "packageId": "com.shamimnoor.muhasabahplus",
-  "host": "muhasabah-plus.app",
+  "host": "muhasabah-plus.netlify.app",
   "name": "Muhasabah: Islamic Lifestyle",
   "launcherName": "Muhasabah",
   "display": "standalone",
@@ -14,8 +14,8 @@
   "backgroundColor": "#0a0d14",
   "enableNotifications": true,
   "startUrl": "/?source=twa",
-  "iconUrl": "https://muhasabah-plus.app/icons/icon-512.png",
-  "maskableIconUrl": "https://muhasabah-plus.app/icons/maskable-512.png",
+  "iconUrl": "https://muhasabah-plus.netlify.app/icons/icon-512.png",
+  "maskableIconUrl": "https://muhasabah-plus.netlify.app/icons/maskable-512.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {
     "path": "./android.keystore",
@@ -28,29 +28,29 @@
       "name": "Prayer hub",
       "shortName": "Prayer",
       "url": "/?open=prayer&source=shortcut",
-      "chosenIconUrl": "https://muhasabah-plus.app/icons/shortcut.png"
+      "chosenIconUrl": "https://muhasabah-plus.netlify.app/icons/shortcut.png"
     },
     {
       "name": "Quran",
       "shortName": "Quran",
       "url": "/?open=quran&source=shortcut",
-      "chosenIconUrl": "https://muhasabah-plus.app/icons/shortcut.png"
+      "chosenIconUrl": "https://muhasabah-plus.netlify.app/icons/shortcut.png"
     },
     {
       "name": "Reminder feed",
       "shortName": "Reminder",
       "url": "/?open=reminder&source=shortcut",
-      "chosenIconUrl": "https://muhasabah-plus.app/icons/shortcut.png"
+      "chosenIconUrl": "https://muhasabah-plus.netlify.app/icons/shortcut.png"
     },
     {
       "name": "Zikr counter",
       "shortName": "Zikr",
       "url": "/?open=zikr&source=shortcut",
-      "chosenIconUrl": "https://muhasabah-plus.app/icons/shortcut.png"
+      "chosenIconUrl": "https://muhasabah-plus.netlify.app/icons/shortcut.png"
     }
   ],
   "generatorApp": "bubblewrap-cli",
-  "webManifestUrl": "https://muhasabah-plus.app/manifest.webmanifest",
+  "webManifestUrl": "https://muhasabah-plus.netlify.app/manifest.webmanifest",
   "fallbackType": "customtabs",
   "features": {
     "locationDelegation": {
@@ -64,7 +64,7 @@
   "isChromeOSOnly": false,
   "isMetaQuest": false,
   "minSdkVersion": 24,
-  "fullScopeUrl": "https://muhasabah-plus.app/",
+  "fullScopeUrl": "https://muhasabah-plus.netlify.app/",
   "shareTarget": {
     "action": "/share-target",
     "method": "POST",

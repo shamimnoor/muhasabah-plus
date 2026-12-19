@@ -1,7 +1,7 @@
 # Android app (Trusted Web Activity)
 
 The Android app is the website wrapped in a Trusted Web Activity. Android opens it full-screen
-**only** if `https://muhasabah-plus.app/.well-known/assetlinks.json` lists the SHA-256
+**only** if `https://muhasabah-plus.netlify.app/.well-known/assetlinks.json` lists the SHA-256
 fingerprint of the key the *installed* app was signed with. If any key is missing, the app
 shows Chrome's address bar at the top.
 
