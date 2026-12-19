@@ -15,7 +15,15 @@ const LANGS = new Set(['en', 'ar', 'bn']);
 
 function validEndpoint(v: unknown): v is string {
   if (typeof v !== 'string' || v.length > 1024) return false;
-  try { return new URL(v).protocol === 'https:'; } catch { return false; }
+  try {
+    const url = new URL(v);
+    if (url.protocol !== 'https:' || url.username || url.password) return false;
+    /* A push service is always a public host name. Refuse IP addresses and local names so a
+     * crafted subscription can never make this server call an internal address. */
+    const host = url.hostname.toLowerCase();
+    if (!host.includes('.') || host.startsWith('[') || /^[\d.]+$/.test(host)) return false;
+    return !/(^|\.)(localhost|local|internal|lan|home|test|invalid)$/.test(host);
+  } catch { return false; }
 }
 function validTz(v: unknown) {
   if (typeof v !== 'string' || v.length > 64) return 'UTC';

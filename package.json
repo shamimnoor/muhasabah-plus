@@ -1,30 +1,30 @@
 {
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.6.0",
-    "@netlify/blobs": "^11.1.8",
-    "@netlify/database": "^2.0.3",
-    "@netlify/functions": "^6.1.1",
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@netlify/blobs": "^11.1.15",
+    "@netlify/database": "^2.0.6",
+    "@netlify/functions": "^6.2.0",
     "@netlify/identity": "^2.0.1",
     "drizzle-orm": "1.0.0-beta.22",
     "web-push": "^4.0.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^26.6.6",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
     "@types/web-push": "^3.6.4",
     "drizzle-kit": "1.0.0-beta.22",
     "esbuild": "^0.28.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "type": "module",
   "name": "muhasabah-plus",
   "version": "2.0.0",
   "private": true,
   "scripts": {
-    "test": "node tests/penalties.cjs && node tests/qibla.cjs && node tests/lemonsqueezy.mjs && node tests/push.mjs",
+    "test": "node tests/penalties.cjs && node tests/qibla.cjs && node tests/lemonsqueezy.mjs && node tests/push.mjs && node tests/references.mjs",
     "check": "npm run typecheck && npm test && npm run test:ui",
     "test:push": "node tests/push.mjs",
-    "test:ui": "npm run -s test:startup && npm run -s test:languages && npm run -s test:celebrate && npm run -s test:donate && npm run -s test:flow && npm run -s test:settings && npm run -s test:journal && npm run -s test:home && npm run -s test:suite && npm run -s test:growth && npm run -s test:prayer && npm run -s test:onboarding && npm run -s test:checklists && npm run -s test:seerah && npm run -s test:widget && npm run -s test:nav",
+    "test:ui": "npm run -s test:startup && npm run -s test:languages && npm run -s test:celebrate && npm run -s test:donate && npm run -s test:flow && npm run -s test:settings && npm run -s test:journal && npm run -s test:home && npm run -s test:suite && npm run -s test:growth && npm run -s test:prayer && npm run -s test:onboarding && npm run -s test:checklists && npm run -s test:seerah && npm run -s test:widget && npm run -s test:nav && npm run -s test:experience && npm run -s test:feed && npm run -s test:location",
     "typecheck": "tsc --noEmit",
     "test:startup": "node tests/startup.cjs",
     "test:celebrate": "node tests/celebrate.cjs",
@@ -46,6 +46,8 @@
     "test:widget": "node tests/widget-responsive.cjs",
     "test:nav": "node tests/mini-nav.cjs",
     "test:onboarding": "node tests/onboarding-location.cjs",
-    "test:location": "node tests/location-calendar.cjs"
+    "test:location": "node tests/location-calendar.cjs",
+    "test:feed": "node tests/feed-swipe.cjs",
+    "test:references": "node tests/references.mjs"
   }
 }
