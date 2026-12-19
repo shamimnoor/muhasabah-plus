@@ -83,7 +83,7 @@ const assert = require('node:assert/strict');
   await page.locator('#mhs-tw-date').waitFor();
   await page.locator('#mhs-tw-date').fill('2026-12-01');
   assert.equal(await page.locator('#mhs-tw-date').inputValue(), '2026-12-01');
-  assert.equal(await page.evaluate(() => MHSShareConfig.url), 'https://muhasabah-plus.app/');
+  assert.equal(await page.evaluate(() => MHSShareConfig.url), 'https://muhasabah-plus.netlify.app/');
   assert.deepEqual(errors, []);
   await page.route('https://api.alquran.cloud/**', r => r.fulfill({json:{data:[{ayahs:[{numberInSurah:1,text:'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ'}]},{ayahs:[{text:'In the name of Allah, the Entirely Merciful, the Especially Merciful.'}]}]}}));
   await page.evaluate(() => MHSQuran.download(1));

@@ -501,7 +501,7 @@
     },
     {
       "platform": "webapp",
-      "url": "https://muhasabah-plus.app/manifest.webmanifest"
+      "url": "https://muhasabah-plus.netlify.app/manifest.webmanifest"
     }
   ],
   "prefer_related_applications": false,
@@ -569,7 +569,7 @@
   "scope_extensions": [
     {
       "type": "origin",
-      "origin": "https://muhasabah-plus.app"
+      "origin": "https://muhasabah-plus.netlify.app"
     }
   ],
   "widgets": [
